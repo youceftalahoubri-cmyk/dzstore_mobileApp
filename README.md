@@ -9,7 +9,7 @@ app is a client of the **existing** DzStore backend (Node.js + Express + MongoDB
 
 ## Student
 
-**Student name:** `[YOUR FULL NAME]`
+**Student name:** `TALAHOUBRI YOUCEF`
 
 **Module:** WAMD — TD-TP 5 · **School:** ENSTA
 
